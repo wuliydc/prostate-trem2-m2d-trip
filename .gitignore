@@ -1,0 +1,37 @@
+# Data and generated outputs (never commit patient or intermediate data)
+data/
+output/
+*.h5ad
+*.h5
+*.hdf5
+*.fcs
+*.rds
+*.RData
+*.mtx
+*.mtx.gz
+*.tsv.gz
+*.csv.gz
+*.parquet
+*.xlsx
+
+# Python caches and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Logs, temporary files, and OS metadata
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.env

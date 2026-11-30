@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this software or the TRIP spatial-topological framework, please cite the accompanying manuscript."
+title: "Androgen deprivation therapy paradoxically reinforces a TREM2+ M2d macrophage 'wall' that bars cytotoxic T cells from prostate tumours"
+type: software
+version: 1.0.0
+date-released: "2026-11-30"
+license: MIT
+repository-code: "https://github.com/wuliydc/prostate-trem2-m2d-trip"
+authors:
+  - family-names: Wu
+    given-names: Liyuan
+  - family-names: Wang
+    given-names: Haoxi
+  - family-names: Pan
+    given-names: Kehao
+  - family-names: Liu
+    given-names: Yiwei
+  - family-names: Xing
+    given-names: Nianzeng
+  - family-names: Liu
+    given-names: Fei
+  - family-names: Zhou
+    given-names: Feng
+  - family-names: Yang
+    given-names: Feiya
+preferred-citation:
+  type: article
+  title: "Androgen deprivation therapy paradoxically reinforces a TREM2+ M2d macrophage 'wall' that bars cytotoxic T cells from prostate tumours"
+  journal: "Theranostics"
+  year: 2026
+  authors:
+    - family-names: Wu
+      given-names: Liyuan
+    - family-names: Wang
+      given-names: Haoxi
+    - family-names: Pan
+      given-names: Kehao
+    - family-names: Liu
+      given-names: Yiwei
+    - family-names: Xing
+      given-names: Nianzeng
+    - family-names: Liu
+      given-names: Fei
+    - family-names: Zhou
+      given-names: Feng
+    - family-names: Yang
+      given-names: Feiya
